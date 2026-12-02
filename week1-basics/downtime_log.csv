@@ -1,0 +1,9 @@
+machine,start_time,end_time,reason
+CNC-01,2026-11-30 08:15,2026-11-30 08:45,tool change
+CNC-01,2026-11-30 13:00,2026-11-30 14:30,breakdown
+CNC-02,2026-11-30 09:00,2026-11-30 09:20,material shortage
+CNC-02,2026-11-30 15:10,2026-11-30 15:40,tool change
+PRESS-01,2026-11-30 10:00,2026-11-30 12:00,breakdown
+PRESS-01,2026-11-30 16:00,2026-11-30 16:15,cleaning
+CNC-01,2026-12-01 08:00,2026-12-01 08:30,tool change
+PRESS-01,2026-12-01 11:00,2026-12-01 11:45,breakdown
