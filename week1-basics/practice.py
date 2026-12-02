@@ -25,7 +25,6 @@ def total_by(rows, column):
 
 
 def print_ranked(title, totals):
-    """Cetak jumlah, daripada paling besar ke paling kecil."""
     print(title)
     ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)
     for name, total in ranked:
